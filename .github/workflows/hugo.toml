@@ -1,0 +1,28 @@
+baseURL = 'https://stackmosaic.github.io/'
+languageCode = 'ko-kr'
+title = 'My Blog'
+theme = 'PaperMod'
+
+[params]
+  description = "fast start"
+  author = "stackmosaic"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[[menu.main]]
+  identifier = "categories"
+  name = "Categories"
+  url = "/categories/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "tags"
+  name = "Tags"
+  url = "/tags/"
+  weight = 20
